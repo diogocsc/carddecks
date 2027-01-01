@@ -12,6 +12,7 @@
                     <field name="url" widget="url" />
                     <field name="image" widget="image"/>
                     <field name="is_public" />
+                    <field name="language_ids" widget="many2many_tags"/>
                     <field name="total_cards" />
                 </group>
                 <h2>Cards</h2>
@@ -31,6 +32,7 @@
                 <field name="url" widget="url"/>
                 <field name="image" widget="image"/>
                 <field name="is_public" />
+                <field name="language_ids" widget="many2many_tags"/>
                 <field name="total_cards" />
             </tree>
         </field>
